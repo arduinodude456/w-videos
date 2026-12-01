@@ -1,1 +1,2 @@
 106935.mkv = Stranger Things S05 EP01
+106936.mkv = Stranger Things S05 EP02
